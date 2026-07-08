@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "postgres-mcp": {
+      "command": "/home/i2cat/Masterdata/.gemini/mcp-servers/postgres-mcp/start.sh",
+      "args": []
+    }
+  }
+}
